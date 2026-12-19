@@ -7,7 +7,9 @@
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Vervet Labs · Open source attack-path analysis</title>
   <meta name="description" content="Vervet Labs builds open source tools that find exploitable attack paths in infrastructure-as-code, before anything is deployed.">
-  <meta name="theme-color" content="#15191E">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f6f2e9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1216" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
   <link rel="stylesheet" href="/style.css">
@@ -15,7 +17,8 @@
 <body>
   <header class="hero">
     <div class="wrap">
-      <img class="logo" src="/assets/vervet-labs.svg" alt="Vervet Labs" width="200" height="215">
+      <img class="logo on-light" src="/assets/vervet-labs.svg" alt="Vervet Labs" width="200" height="215">
+      <img class="logo on-dark" src="/assets/vervet-labs-dark.svg" alt="Vervet Labs" width="200" height="215">
       <p class="eyebrow"><span class="dot" aria-hidden="true"></span>New website on the way</p>
       <h1>See your infrastructure the way an attacker would.</h1>
       <p class="lead">Vervet Labs is a small team building open source security tools. We turn infrastructure-as-code and scanner findings into the attack paths that actually matter, before anything ships.</p>
@@ -25,7 +28,8 @@
   <main class="wrap">
     <section class="card" aria-labelledby="chutter-title">
       <div class="card-head">
-        <img src="/assets/chutter-horizontal.svg" alt="" width="200" height="77">
+        <img class="on-light" src="/assets/chutter-horizontal.svg" alt="" width="200" height="77">
+        <img class="on-dark" src="/assets/chutter-horizontal-dark.svg" alt="" width="200" height="77">
         <span class="status">Early development</span>
       </div>
       <h2 id="chutter-title">Chutter</h2>
