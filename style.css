@@ -9,8 +9,64 @@
   --sand: #e8d9b5;
   --accent: #0f766e;
   --accent-bright: #14b8a6;
+  --status-bg: #fdf3dc;
+  --status-ink: #7a5200;
+  --button-bg: #15191e;
+  --button-ink: #ffffff;
+  --button-hover: #0f766e;
+  --shadow: 0 1px 2px rgb(21 25 30 / 4%), 0 8px 24px rgb(21 25 30 / 6%);
   color-scheme: light;
 }
+
+/* Dark theme: follows the system setting; data-theme forces one theme. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ink: #eef0f2;
+    --ink-2: #c3c9d1;
+    --muted: #8d96a2;
+    --rule: #2a3038;
+    --paper: #0f1216;
+    --card: #171b20;
+    --sand: #8a7a55;
+    --accent: #2dd4bf;
+    --status-bg: #3a2e12;
+    --status-ink: #f3cf7a;
+    --button-bg: #eef0f2;
+    --button-ink: #0f1216;
+    --button-hover: #2dd4bf;
+    --shadow: 0 1px 2px rgb(0 0 0 / 30%), 0 8px 24px rgb(0 0 0 / 35%);
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  --ink: #eef0f2;
+  --ink-2: #c3c9d1;
+  --muted: #8d96a2;
+  --rule: #2a3038;
+  --paper: #0f1216;
+  --card: #171b20;
+  --sand: #8a7a55;
+  --accent: #2dd4bf;
+  --status-bg: #3a2e12;
+  --status-ink: #f3cf7a;
+  --button-bg: #eef0f2;
+  --button-ink: #0f1216;
+  --button-hover: #2dd4bf;
+  --shadow: 0 1px 2px rgb(0 0 0 / 30%), 0 8px 24px rgb(0 0 0 / 35%);
+  color-scheme: dark;
+}
+
+/* Logos: one image per theme, the other one is hidden. */
+:root .on-dark { display: none; }
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .on-light { display: none; }
+  :root:not([data-theme="light"]) .on-dark { display: block; }
+}
+
+:root[data-theme="dark"] .on-light { display: none; }
+:root[data-theme="dark"] .on-dark { display: block; }
 
 * { box-sizing: border-box; }
 
@@ -92,7 +148,7 @@ h1 {
   border: 1px solid var(--rule);
   border-radius: 16px;
   background: var(--card);
-  box-shadow: 0 1px 2px rgb(21 25 30 / 4%), 0 8px 24px rgb(21 25 30 / 6%);
+  box-shadow: var(--shadow);
 }
 
 .card-head {
@@ -112,8 +168,8 @@ h1 {
 .status {
   padding: 4px 12px;
   border-radius: 999px;
-  background: #fdf3dc;
-  color: #7a5200;
+  background: var(--status-bg);
+  color: var(--status-ink);
   font-size: 13px;
   font-weight: 600;
 }
@@ -153,14 +209,14 @@ h2 {
   gap: 8px;
   padding: 11px 20px;
   border-radius: 10px;
-  background: var(--ink);
-  color: #fff;
+  background: var(--button-bg);
+  color: var(--button-ink);
   font-weight: 600;
   text-decoration: none;
   transition: background-color 0.15s ease;
 }
 
-.button:hover { background: var(--accent); }
+.button:hover { background: var(--button-hover); }
 
 a:focus-visible {
   outline: 3px solid var(--accent-bright);
