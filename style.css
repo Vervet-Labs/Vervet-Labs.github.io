@@ -1,0 +1,220 @@
+/* Vervet Labs brand: charcoal, sand, teal (see chutter-ai/docs/typst/vervet.typ). */
+:root {
+  --ink: #15191e;
+  --ink-2: #3d4652;
+  --muted: #5b6370;
+  --rule: #e3ddd0;
+  --paper: #f6f2e9;
+  --card: #ffffff;
+  --sand: #e8d9b5;
+  --accent: #0f766e;
+  --accent-bright: #14b8a6;
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 17px/1.6 Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.wrap {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Hero */
+.hero {
+  padding: 72px 0 40px;
+  text-align: center;
+}
+
+.logo {
+  display: block;
+  width: 168px;
+  height: auto;
+  margin: 0 auto 32px;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 20px;
+  padding: 6px 14px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--ink-2);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent-bright);
+  box-shadow: 0 0 0 4px rgb(20 184 166 / 18%);
+}
+
+h1 {
+  margin: 0 auto 16px;
+  max-width: 21ch;
+  font-size: clamp(32px, 6vw, 48px);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  font-weight: 700;
+}
+
+.lead {
+  margin: 0 auto;
+  max-width: 58ch;
+  color: var(--ink-2);
+  font-size: 19px;
+}
+
+/* Chutter card */
+.card {
+  margin: 24px 0 0;
+  padding: 32px;
+  border: 1px solid var(--rule);
+  border-radius: 16px;
+  background: var(--card);
+  box-shadow: 0 1px 2px rgb(21 25 30 / 4%), 0 8px 24px rgb(21 25 30 / 6%);
+}
+
+.card-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.card-head img {
+  width: 200px;
+  height: auto;
+}
+
+.status {
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: #fdf3dc;
+  color: #7a5200;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+h2 {
+  margin: 0 0 8px;
+  font-size: 22px;
+  letter-spacing: -0.01em;
+}
+
+.card p,
+.why p {
+  margin: 0 0 16px;
+  color: var(--ink-2);
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 24px;
+  padding: 0;
+  list-style: none;
+}
+
+.tags li {
+  padding: 3px 10px;
+  border-radius: 6px;
+  background: var(--paper);
+  color: var(--ink-2);
+  font: 500 13px/1.6 "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 20px;
+  border-radius: 10px;
+  background: var(--ink);
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.15s ease;
+}
+
+.button:hover { background: var(--accent); }
+
+a:focus-visible {
+  outline: 3px solid var(--accent-bright);
+  outline-offset: 3px;
+}
+
+/* Why */
+.why {
+  margin: 48px 0 0;
+  padding: 0 4px 0 20px;
+  border-left: 3px solid var(--sand);
+}
+
+.why em {
+  color: var(--accent);
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* Footer */
+.footer {
+  margin-top: 64px;
+  padding-top: 24px;
+  padding-bottom: 48px;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin-bottom: 8px;
+}
+
+.footer a {
+  color: var(--ink-2);
+  text-decoration: none;
+}
+
+.footer a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.footer p { margin: 0; }
+
+@media (max-width: 560px) {
+  .hero { padding-top: 48px; }
+  .card { padding: 24px; }
+  .lead { font-size: 17px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button { transition: none; }
+}

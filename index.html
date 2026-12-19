@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Vervet Labs · Open source attack-path analysis</title>
+  <meta name="description" content="Vervet Labs builds open source tools that find exploitable attack paths in infrastructure-as-code, before anything is deployed.">
+  <meta name="theme-color" content="#15191E">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <img class="logo" src="/assets/vervet-labs.svg" alt="Vervet Labs" width="200" height="215">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>New website on the way</p>
+      <h1>See your infrastructure the way an attacker would.</h1>
+      <p class="lead">Vervet Labs is a small team building open source security tools. We turn infrastructure-as-code and scanner findings into the attack paths that actually matter, before anything ships.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card" aria-labelledby="chutter-title">
+      <div class="card-head">
+        <img src="/assets/chutter-horizontal.svg" alt="" width="200" height="77">
+        <span class="status">Early development</span>
+      </div>
+      <h2 id="chutter-title">Chutter</h2>
+      <p>Shift-left attack-path analysis. Chutter reads Terraform (AWS) and Kubernetes, adds the findings of Trivy or Checkov, and builds the graph of paths an attacker could really follow. One alert per path, explained step by step, right in your pull requests.</p>
+      <ul class="tags" aria-label="Supported inputs">
+        <li>Terraform · AWS</li>
+        <li>Kubernetes</li>
+        <li>Trivy</li>
+        <li>Checkov</li>
+        <li>SARIF</li>
+      </ul>
+      <a class="button" href="https://github.com/Vervet-Labs/chutter">Follow Chutter on GitHub <span aria-hidden="true">→</span></a>
+    </section>
+
+    <section class="why" aria-labelledby="why-title">
+      <h2 id="why-title">Why vervets?</h2>
+      <p>Vervet monkeys warn their troop with a different alarm call for each predator. The call for a snake is a <em>chutter</em>. Our tools aim to do the same: one clear warning, about a real threat, early enough to act.</p>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <nav aria-label="Links">
+      <a href="https://github.com/Vervet-Labs">GitHub</a>
+      <a href="mailto:contact@vervetlabs.com">contact@vervetlabs.com</a>
+      <a href="https://github.com/Vervet-Labs/.github/blob/main/SECURITY.md">Security policy</a>
+    </nav>
+    <p>© 2026 Vervet Labs · Open source under Apache-2.0</p>
+  </footer>
+</body>
+</html>
